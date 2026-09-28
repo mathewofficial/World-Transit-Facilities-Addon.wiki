@@ -1,0 +1,1 @@
+© Copyright 2026. Licensed on Modrinth as ARR (All Rights Reserved).
